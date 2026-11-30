@@ -1069,3 +1069,22 @@
 @media (prefers-reduced-motion: reduce) {
   .partner-logo, .partner-logo img { transition: none; }
 }
+
+/* SIGNATURE WORK 카드: hover 모션 + 클릭하면 PROJECTS의 같은 카드로 이동 */
+#project .signature-card { position: relative; cursor: pointer; }
+#project .signature-link { color: inherit; text-decoration: none; }
+#project .signature-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+#project .signature-card .signature-image img { transition: transform 700ms cubic-bezier(.2, .7, .2, 1); }
+#project .signature-card:hover .signature-image img,
+#project .signature-card:focus-within .signature-image img { transform: scale(1.06); }
+#project .signature-link {
+  background: linear-gradient(var(--color-yellow), var(--color-yellow)) no-repeat 0 100% / 0 2px;
+  transition: background-size 400ms ease;
+}
+#project .signature-card:hover .signature-link,
+#project .signature-link:focus-visible { background-size: 100% 2px; }
+#project .signature-link:focus-visible { outline: none; }
+#project .signature-card:focus-within { outline: 1px solid var(--color-yellow); outline-offset: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  #project .signature-card .signature-image img, #project .signature-link { transition: none; }
+}

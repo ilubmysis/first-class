@@ -11,7 +11,22 @@ document.addEventListener("DOMContentLoaded", () => {
     more.hidden = shown >= cards.length;
   };
   more.addEventListener("click", () => { shown += step; update(); });
+
+  // 주소에 #카드아이디가 있으면 그 카드가 보이도록 펼치고, 스크롤한 뒤 잠깐 반짝인다
+  const target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+  const index = target ? cards.indexOf(target) : -1;
+  if (index >= 0) shown = Math.ceil((index + 1) / step) * step;
   update();
+  if (index >= 0) {
+    requestAnimationFrame(() => {
+      target.scrollIntoView({ block: "center" });
+      // 등장 모션이 끝난 뒤에 반짝인다
+      setTimeout(() => {
+        target.classList.add("is-flash");
+        setTimeout(() => target.classList.remove("is-flash"), 1500);
+      }, 900);
+    });
+  }
 });
 
 // 움직임 줄이기 설정이면 영상을 자동 재생하지 않는다

@@ -39,3 +39,17 @@
   .projects-more { margin-top: 56px; }
 }
 @media (prefers-reduced-motion: reduce) { .projects-more { transition: none; } }
+
+/* 랜딩 대표작에서 넘어왔을 때 해당 카드를 잠깐 반짝인다 */
+.project-card { scroll-margin-top: 120px; }
+.project-card.is-flash .signature-image { animation: project-flash 700ms ease 2; }
+.project-card.is-flash h3 { animation: project-flash-text 700ms ease 2; }
+@keyframes project-flash {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 196, 0, 0); filter: none; }
+  40% { box-shadow: 0 0 0 6px var(--color-yellow); filter: brightness(1.15); }
+}
+@keyframes project-flash-text { 40% { color: #b08c00; } }
+@media (prefers-reduced-motion: reduce) {
+  .project-card.is-flash .signature-image { animation: none; box-shadow: 0 0 0 4px var(--color-yellow); }
+  .project-card.is-flash h3 { animation: none; }
+}
