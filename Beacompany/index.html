@@ -3,7 +3,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BE:A COMPANY</title>
 <link rel="stylesheet" href="../css/default.css"><link rel="stylesheet" href="../font/css/pretendardvariable.css"><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/contact-modal.css"><link rel="stylesheet" href="css/reveal.css"><script src="js/reveal.js" defer></script><script src="js/contact-modal.js" defer></script>
-<script src="js/main.js?v=8" defer></script></head><body><div id="wrap">
+<script src="js/main.js?v=9" defer></script></head><body><div id="wrap">
 <header class="site-header"><div class="header-inner">
 <a class="brand-mark" href="#" aria-label="BE:A Company home"><img src="img/logo_white.svg" alt="BE:A Company"></a>
 <nav class="main-nav" aria-label="Main navigation"><a href="about.html">ABOUT</a><a href="projects.html">PROJECTS</a></nav>
@@ -85,47 +85,17 @@
   <div class="partners-inner">
     <h2 class="partners-title">PARTNERS</h2>
     <p class="partners-description">함께 프로젝트를 만들어 온 파트너</p>
-    <div class="partners-marquee" aria-label="파트너 로고 목록">
-      <div class="partners-track">
-        <div class="partners-group">
-          <button class="partner-logo" type="button" data-partner="dongbu" aria-pressed="false"><img src="img/partner_dongbu.png" alt="동부건설"></button>
-          <button class="partner-logo" type="button" data-partner="matplaza" aria-pressed="false"><img src="img/partner_matplaza.png" alt="MATPLAZA"></button>
-          <button class="partner-logo" type="button" data-partner="suncheon" aria-pressed="false"><img src="img/순천시new.svg" alt="순천시"></button>
-          <button class="partner-logo" type="button" data-partner="lh" aria-pressed="false"><img src="img/한국토지.svg" alt="LH 한국토지주택공사"></button>
-          <button class="partner-logo" type="button" data-partner="hyundai" aria-pressed="false"><img src="img/현대건설.svg" alt="현대건설"></button>
-          <button class="partner-logo" type="button" data-partner="seocho" aria-pressed="false"><img src="img/partner_seocho.png" alt="서초구"></button>
-        </div>
-        <div class="partners-group" aria-hidden="true">
-          <button class="partner-logo" type="button" data-partner="dongbu" tabindex="-1" aria-pressed="false"><img src="img/partner_dongbu.png" alt=""></button>
-          <button class="partner-logo" type="button" data-partner="matplaza" tabindex="-1" aria-pressed="false"><img src="img/partner_matplaza.png" alt=""></button>
-          <button class="partner-logo" type="button" data-partner="suncheon" tabindex="-1" aria-pressed="false"><img src="img/순천시new.svg" alt=""></button>
-          <button class="partner-logo" type="button" data-partner="lh" tabindex="-1" aria-pressed="false"><img src="img/한국토지.svg" alt=""></button>
-          <button class="partner-logo" type="button" data-partner="hyundai" tabindex="-1" aria-pressed="false"><img src="img/현대건설.svg" alt=""></button>
-          <button class="partner-logo" type="button" data-partner="seocho" tabindex="-1" aria-pressed="false"><img src="img/partner_seocho.png" alt=""></button>
-        </div>
-      </div>
-    </div>
-    <!-- 반대 방향 띠: 위 띠와 같은 로고를 3개 밀린 순서로. 장식용이라 보조기기에서는 숨김 -->
-    <div class="partners-marquee partners-marquee--reverse" aria-hidden="true">
-      <div class="partners-track">
-        <div class="partners-group">
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="lh" aria-pressed="false"><img src="img/한국토지.svg" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="hyundai" aria-pressed="false"><img src="img/현대건설.svg" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="seocho" aria-pressed="false"><img src="img/partner_seocho.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="dongbu" aria-pressed="false"><img src="img/partner_dongbu.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="matplaza" aria-pressed="false"><img src="img/partner_matplaza.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="suncheon" aria-pressed="false"><img src="img/순천시new.svg" alt=""></button>
-        </div>
-        <div class="partners-group">
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="lh" aria-pressed="false"><img src="img/한국토지.svg" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="hyundai" aria-pressed="false"><img src="img/현대건설.svg" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="seocho" aria-pressed="false"><img src="img/partner_seocho.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="dongbu" aria-pressed="false"><img src="img/partner_dongbu.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="matplaza" aria-pressed="false"><img src="img/partner_matplaza.png" alt=""></button>
-          <button class="partner-logo" type="button" tabindex="-1" data-partner="suncheon" aria-pressed="false"><img src="img/순천시new.svg" alt=""></button>
-        </div>
-      </div>
-    </div>
+    <ul class="partners-board" aria-label="파트너 로고 목록">
+      <li><button class="partner-logo" type="button" data-partner="dongbu" aria-pressed="false"><img src="img/partner_dongbu.png" alt="동부건설"></button></li>
+      <li><button class="partner-logo" type="button" data-partner="matplaza" aria-pressed="false"><img src="img/partner_matplaza.png" alt="MATPLAZA"></button></li>
+      <li><button class="partner-logo" type="button" data-partner="suncheon" aria-pressed="false"><img src="img/순천시new.svg" alt="순천시"></button></li>
+      <li><button class="partner-logo" type="button" data-partner="lh" aria-pressed="false"><img src="img/한국토지.svg" alt="LH 한국토지주택공사"></button></li>
+      <li><button class="partner-logo" type="button" data-partner="hyundai" aria-pressed="false"><img src="img/현대건설.svg" alt="현대건설"></button></li>
+      <li><button class="partner-logo" type="button" data-partner="seocho" aria-pressed="false"><img src="img/partner_seocho.png" alt="서초구"></button></li>
+      <!-- 빈 칸: 로고가 생기면 채운다 -->
+      <li class="partner-empty" aria-hidden="true"></li>
+      <li class="partner-empty" aria-hidden="true"></li>
+    </ul>
   </div>
 </section>
 <section class="contact-sec" id="contact">

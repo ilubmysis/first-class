@@ -13,13 +13,14 @@
   // B. 떠오르기
   const UPS = [
     ".intro-heading p", "#services .services-head", "#project .services-head",
-    ".partners-description", ".partners-marquee", ".contact-options > p", ".contact-cta",
+    ".partners-description", ".contact-options > p", ".contact-cta",
     ".about-eyebrow", ".about-hero-foot", ".about-lead", ".about-intro-copy > p:not(.about-lead)", ".fields-copy", ".about-cta-links",
     ".projects-eyebrow", ".projects-count", ".projects-more",
   ];
   // C. 차례로 등장: [묶음, 항목, 간격(ms), 한 줄 개수(0이면 끝까지 이어서)]
   const STAGGERS = [
     [".service-cards", ".service-card", 100, 0],
+    [".partners-board", "li", 80, 0],
     [".signature-grid", ".signature-card", 120, 3],
     [".contact-fields", ".contact-option", 80, 0],
     [".fields-list", "li", 100, 0],
