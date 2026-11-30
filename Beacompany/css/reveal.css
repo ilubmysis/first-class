@@ -23,13 +23,15 @@
   transition: clip-path 1000ms cubic-bezier(.7, 0, .2, 1);
   transition-delay: var(--reveal-delay, 0ms);
 }
-.reveal-on .reveal-image img {
+.reveal-on .reveal-image img,
+.reveal-on .reveal-image video {
   transform: scale(1.15);
   transition: transform 1400ms cubic-bezier(.2, .7, .2, 1);
   transition-delay: var(--reveal-delay, 0ms);
 }
 .reveal-on .reveal-image.is-visible { clip-path: inset(0 0 0 0); }
-.reveal-on .reveal-image.is-visible img { transform: none; }
+.reveal-on .reveal-image.is-visible img,
+.reveal-on .reveal-image.is-visible video { transform: none; }
 
 @media (max-width: 560px) {
   .reveal-on .reveal { transform: translateY(24px); }
