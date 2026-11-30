@@ -1056,3 +1056,11 @@
   .partner-logo[data-partner="dongbu"] img,
   .partner-logo[data-partner="seocho"] img { height: 62px; }
 }
+
+/* Partners: 반대 방향 두 번째 띠 */
+.partners-sec .partners-marquee:has(+ .partners-marquee) { margin-bottom: 0; }
+.partners-sec .partners-marquee + .partners-marquee { margin-top: 28px; }
+.partners-marquee--reverse .partners-track { animation-direction: reverse; }
+@media (max-width: 560px) {
+  .partners-sec .partners-marquee + .partners-marquee { margin-top: 16px; }
+}

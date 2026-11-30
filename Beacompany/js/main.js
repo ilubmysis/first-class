@@ -136,11 +136,11 @@ document.addEventListener("DOMContentLoaded", () => {
     update();
 });
 
-// Partners: 로고를 클릭하면 띠가 멈추고 그 로고가 강조된다. 다시 누르거나 바깥을 누르면 해제.
+// Partners: 로고를 클릭하면 띠가 멈추고 그 로고가 강조된다(위아래 띠 모두). 다시 누르거나 바깥을 누르면 해제.
 document.addEventListener("DOMContentLoaded", () => {
-    const marquee = document.querySelector(".partners-marquee");
-    if (!marquee) return;
-    const logos = marquee.querySelectorAll(".partner-logo");
+    const marquees = document.querySelectorAll(".partners-marquee");
+    if (!marquees.length) return;
+    const logos = document.querySelectorAll(".partners-marquee .partner-logo");
 
     const select = (key) => {
         logos.forEach((logo) => {
@@ -148,7 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
             logo.classList.toggle("is-active", on);
             logo.setAttribute("aria-pressed", String(on));
         });
-        marquee.classList.toggle("is-paused", Boolean(key));
+        marquees.forEach((marquee) => marquee.classList.toggle("is-paused", Boolean(key)));
     };
 
     logos.forEach((logo) => {
