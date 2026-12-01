@@ -135,7 +135,7 @@ ul { list-style: none; }
 }
 .skill-icon img { height: 34px; width: auto; }
 .skill-icon img.icon-vscode { height: 30px; }
-.skill-text { display: flex; flex-direction: column; gap: 2px; }
+.skill-text { display: flex; align-items: baseline; gap: 12px; }
 .skill-text strong { font-size: 24px; font-weight: 500; }
 .skill-text small { font-size: 20px; color: var(--gray); }
 
