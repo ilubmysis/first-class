@@ -53,6 +53,10 @@ ul { list-style: none; }
     font-weight: 600;
     line-height: 1.2;
 }
+.name-ko {
+    display: inline-block;
+    transform: skewX(-12deg);
+}
 .profile-birth {
     margin-top: 2px;
     font-size: 24px;
