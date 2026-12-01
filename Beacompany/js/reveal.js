@@ -33,7 +33,7 @@
     [".hero-panel", 150],
   ];
   // 숫자 카운트
-  const COUNTS = [".philosophy-item strong"];
+  const COUNTS = [".philosophy-item strong", ".projects-count strong"];
 
   const root = document.documentElement;
   root.classList.add("reveal-on");
