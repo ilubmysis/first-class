@@ -248,15 +248,9 @@ ul { list-style: none; }
     .btn { font-size: 16px; height: 42px; }
 }
 
-/* ---------- 스크롤 스냅: 넓고 충분히 높은 화면에서만 ---------- */
-/* default.css의 overflow-x: hidden이 body를 스크롤 컨테이너로 만들어 스냅을 막으므로 clip으로 바꿈 */
-html, body { overflow-x: clip; }
-
+/* ---------- 풀페이지 스크롤 (js/fullpage.js) ---------- */
+html.is-fullpage, html.is-fullpage body { overflow: hidden; }
+.fullpage-track { will-change: transform; }
 @media (min-width: 1101px) and (min-height: 760px) {
-    html { scroll-snap-type: y mandatory; }
-    .page {
-        scroll-snap-align: start;
-        min-height: 100vh;
-    }
     .works { padding-bottom: 40px; }
 }
