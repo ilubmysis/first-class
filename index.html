@@ -3,18 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Class</title>
+    <title>안재희 포트폴리오</title>
+    <link rel="stylesheet" href="css/default.css">
+    <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-    <h1>Hella, World!</h1>
-    <nav aria-label="페이지 목록">
-        <a href="burgerking/login.html">버거킹 로그인 UI</a> <br><br>
-        <a href="burgerking/password-1.html">버거킹 비밀번호 재설정-1</a> <br><br>
-        <a href="burgerking/password-2.html">버거킹 비밀번호 재설정-2</a> <br><br>
-        <a href="McDonald/login.html">맥도날드 로그인 UI</a> <br><br>
-        <a href="McDonald/password-1.html">맥도날드 비밀번호 재설정-1</a> <br><br>
-        <a href="Beacompany/index.html">BE:A COMPANY</a> <br><br>
-        <a href="Re-design/index.html">건강헤아림 상세페이지 리디자인</a>
-    </nav>
+    <main>
+        <!-- 1. 소개 -->
+        <section class="page intro" aria-labelledby="intro-title">
+            <h1 id="intro-title" class="page-title">저의<br><strong>소개</strong>입니다.</h1>
+
+            <div class="intro-body">
+                <div class="profile">
+                    <p class="profile-name">안재희<br>AHN JAEHEE</p>
+                    <p class="profile-birth">2008.09.19</p>
+
+                    <ul class="contact-list">
+                        <li>
+                            <a href="tel:+821096592457">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+                                +82 10-9659-2457
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:ahn1202yun@gmail.com">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><polyline points="3,6.5 12,13 21,6.5"/></svg>
+                                ahn1202yun@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/ilubmysis" target="_blank" rel="noopener">
+                                <img src="img/icon-github.png" alt="">
+                                github.com/ilubmysis
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/ilubmysis" target="_blank" rel="noopener">
+                                <img src="img/icon-instagram.png" alt="">
+                                @ilubmysis
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="resume">
+                    <section class="resume-block">
+                        <h2>EDUCATION</h2>
+                        <dl class="education">
+                            <div>
+                                <dt>2026.12.02</dt>
+                                <dd>하이미디어아카데미 AI활용 웹콘텐츠 양성과정 수료</dd>
+                            </div>
+                            <div>
+                                <dt>2027.01.07</dt>
+                                <dd>부천정보산업고등학교 AI영상콘텐츠과 졸업 (예정)</dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <section class="resume-block">
+                        <h2>SKILLS</h2>
+                        <ul class="skills">
+                            <li>
+                                <span class="skill-icon is-filled">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="8,7 3,12 8,17"/><polyline points="16,7 21,12 16,17"/></svg>
+                                </span>
+                                <span class="skill-text">
+                                    <strong>VS Code</strong>
+                                    <small>HTML &amp; CSS, JS</small>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="skill-icon is-outlined">
+                                    <img src="img/icon-figma.png" alt="">
+                                </span>
+                                <span class="skill-text">
+                                    <strong>Figma</strong>
+                                </span>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 대표 작업 -->
+        <section class="page works" aria-labelledby="works-title">
+            <h1 id="works-title" class="page-title">저의<br>대표 <strong>작업</strong>.</h1>
+
+            <div class="work-list">
+                <article class="work work-bea">
+                    <div class="work-thumb is-browser">
+                        <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <img src="img/work-bea.png" alt="BE:A COMPANY 리뉴얼 사이트 메인 화면">
+                    </div>
+                    <div class="work-info">
+                        <h3>BE:A COMPANY 웹사이트 리뉴얼 <span>HTML / CSS / JS</span></h3>
+                        <div class="work-links">
+                            <a class="btn btn-primary" href="Beacompany/index.html" target="_blank" rel="noopener">내 사이트 ↗</a>
+                            <a class="btn btn-outline" href="https://beacompany.co.kr" target="_blank" rel="noopener">원본 사이트 ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work work-haearim">
+                    <div class="work-thumb">
+                        <img src="Re-design/magnesium-01.png" alt="건강헤아림 산화 마그네슘 400 상세페이지 리디자인 첫 화면">
+                    </div>
+                    <div class="work-info">
+                        <h3>건강헤아림 상세페이지 리디자인 <span>Figma</span></h3>
+                        <div class="work-links">
+                            <a class="btn btn-primary" href="Re-design/index.html" target="_blank" rel="noopener">내 사이트 ↗</a>
+                            <a class="btn btn-outline" href="https://haearim.co.kr/product/detail.html?product_no=15&amp;cate_no=31&amp;display_group=1" target="_blank" rel="noopener">원본 사이트 ↗</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
